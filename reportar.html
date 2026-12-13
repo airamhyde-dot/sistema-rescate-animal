@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportar Rescate | Sistema de Control</title>
+</head>
+<body>
+    <header>
+        <img src="assets/img/logo.png" alt="Logotipo del Refugio" width="100" height="100">
+        <h1>Sistema de Control de Rescate y Adopción</h1>
+        <p>Módulo de registro de nuevos casos</p>
+    </header>
+
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="reportar.html">Reportar Rescate</a></li>
+            <li><a href="rescates.html">Casos Registrados</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Formulario de Ingreso de Animal Rescatado</h2>
+            <form action="#" method="post">
+                <div>
+                    <label for="titulo-caso">Título del caso o nombre provisional:</label><br>
+                    <input type="text" id="titulo-caso" name="titulo_caso" required>
+                </div>
+                <br>
+                <div>
+                    <label for="categoria-animal">Categoría:</label><br>
+                    <select id="categoria-animal" name="categoria" required>
+                        <option value="">-- Seleccione --</option>
+                        <option value="perros">Perros</option>
+                        <option value="gatos">Gatos</option>
+                        <option value="fauna_silvestre">Fauna Silvestre</option>
+                    </select>
+                </div>
+                <br>
+                <fieldset>
+                    <legend>Urgencia médica:</legend>
+                    <input type="radio" id="urgencia-alta" name="urgencia" value="alta" required>
+                    <label for="urgencia-alta">Alta</label><br>
+                    <input type="radio" id="urgencia-media" name="urgencia" value="media">
+                    <label for="urgencia-media">Media</label><br>
+                    <input type="radio" id="urgencia-baja" name="urgencia" value="baja">
+                    <label for="urgencia-baja">Baja</label>
+                </fieldset>
+                <br>
+                <div>
+                    <label for="descripcion-estado">Descripción detallada:</label><br>
+                    <textarea id="descripcion-estado" name="descripcion" rows="5" cols="40" required></textarea>
+                </div>
+                <br>
+                <button type="submit">Registrar Caso</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sistema de Control de Rescate y Adopción</p>
+    </footer>
+</body>
+</html>
